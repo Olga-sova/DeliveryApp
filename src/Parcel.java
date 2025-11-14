@@ -16,6 +16,7 @@ abstract class Parcel {
 
 
 
+
     public void packageItem(){
         System.out.println("Посылка " + description + " упакована.");
     }
@@ -24,9 +25,7 @@ abstract class Parcel {
         System.out.println(toString());
     }
 
-    public Integer calculateDeliveryCost() {
-       return weight * baseCost;
-    }
+    public abstract Integer calculateDeliveryCost();
 
     public String getDescription() {
         return description;

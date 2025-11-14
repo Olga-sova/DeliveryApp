@@ -93,9 +93,7 @@ public class DeliveryApp {
             case 1 -> new StandardParcel(description, weight, address, sendDay);
             case 2 -> new FragileParcel(description, weight, address, sendDay);
             case 3 -> new PerishableParcel(description, weight, address, sendDay, timeToLive);
-            default -> {
-                throw new IllegalArgumentException("Ввод неверный.");
-            }
+            default -> throw new IllegalArgumentException("Ввод неверный.");
         };
     }
 
@@ -189,8 +187,6 @@ public class DeliveryApp {
         }
         return sumOfDeliveryCost;
     }
-
-
 }
 
 

@@ -31,13 +31,14 @@ public class DeliveryAppTest {
         deliveryApp.addParcelToCollection(2);
 
         int expectedTotalCost = 30;
-        assertEquals(expectedTotalCost, deliveryApp.getSumOfDeliveryCost());
+        assertEquals(expectedTotalCost,
+                DeliveryApp.getSumOfDeliveryCost());
     }
 
     @Test
     public void testCalculateCostsEmptyParcels() {
 
         int expectedTotalCost = 0;
-        assertEquals(expectedTotalCost, deliveryApp.getSumOfDeliveryCost());
+        assertEquals(expectedTotalCost, DeliveryApp.getSumOfDeliveryCost());
     }
 }
